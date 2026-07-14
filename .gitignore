@@ -1,0 +1,7 @@
+cd "c:\Users\prejj\OneDrive\문서\바탕 화면\정보정리\semester-timeline"
+git init
+git add .
+git commit -m "Initial commit: Semester Timeline App"
+git branch -M main
+git remote add origin 본인의깃허브레포지토리주소
+git push -u origin main
